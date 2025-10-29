@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونة التقنية والابتكار</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-blog"></i> مدونة التقنية</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#articles">المقالات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">من نحن</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-3 fw-bold mb-4">مرحباً بك في عالم التقنية</h1>
+                    <p class="lead mb-4">اكتشف أحدث المقالات والأخبار في عالم البرمجة والتكنولوجيا والذكاء الاصطناعي</p>
+                    <button class="btn btn-primary btn-lg" onclick="scrollToArticles()">
+                        <i class="fas fa-arrow-down"></i> استكشف المقالات
+                    </button>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=600&fit=crop" 
+                         alt="Technology" class="img-fluid rounded shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="featured-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5"><i class="fas fa-star text-warning"></i> المقال المميز</h2>
+            <div class="card featured-card shadow-lg">
+                <div class="row g-0">
+                    <div class="col-md-6">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop" 
+                             class="img-fluid rounded-start h-100 object-fit-cover" alt="AI Technology">
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card-body p-5">
+                            <span class="badge bg-primary mb-3">ذكاء اصطناعي</span>
+                            <h3 class="card-title mb-3">مستقبل الذكاء الاصطناعي في 2025</h3>
+                            <p class="card-text text-muted mb-4">
+                                يشهد عالم الذكاء الاصطناعي تطوراً هائلاً في السنوات الأخيرة، حيث أصبح جزءاً لا يتجزأ من حياتنا اليومية. 
+                                من المساعدات الصوتية إلى أنظمة التعلم الآلي المتقدمة، يعيد الذكاء الاصطناعي تشكيل كيفية تفاعلنا مع التكنولوجيا...
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="author-info">
+                                    <i class="fas fa-user-circle"></i> أحمد محمد
+                                </div>
+                                <div class="date-info">
+                                    <i class="fas fa-calendar"></i> 25 أكتوبر 2025
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-primary mt-3" onclick="showArticle('featured')">
+                                قراءة المزيد <i class="fas fa-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section id="articles" class="articles-section py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5"><i class="fas fa-newspaper"></i> أحدث المقالات</h2>
+            <div class="row g-4">
+                <!-- Article 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card article-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=600&fit=crop" 
+                             class="card-img-top" alt="Web Development">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">تطوير الويب</span>
+                            <h5 class="card-title">أساسيات React للمبتدئين</h5>
+                            <p class="card-text">تعلم كيفية بناء تطبيقات ويب حديثة باستخدام مكتبة React الشهيرة من خلال هذا الدليل الشامل...</p>
+                            <div class="article-meta">
+                                <span><i class="fas fa-eye"></i> 1,234</span>
+                                <span><i class="fas fa-comments"></i> 45</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <button class="btn btn-sm btn-primary" onclick="showArticle(1)">اقرأ المقال</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card article-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800&h=600&fit=crop" 
+                             class="card-img-top" alt="Programming">
+                        <h5 class="card-title">لغة Python وتطبيقاتها العملية</h5>
+                            <p class="card-text">اكتشف قوة لغة Python في مجالات تحليل البيانات، التعلم الآلي، وتطوير التطبيقات...</p>
+                            <div class="article-meta">
+                                <span><i class="fas fa-eye"></i> 2,156</span>
+                                <span><i class="fas fa-comments"></i> 67</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <button class="btn btn-sm btn-primary" onclick="showArticle(2)">اقرأ المقال</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card article-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=600&fit=crop" 
+                             class="card-img-top" alt="Cybersecurity">
+                        <div class="card-body">
+                            <span class="badge bg-danger mb-2">أمن المعلومات</span>
+                            <h5 class="card-title">حماية بياناتك على الإنترنت</h5>
+                            <p class="card-text">نصائح وإرشادات مهمة لحماية معلوماتك الشخصية والحفاظ على خصوصيتك الرقمية...</p>
+                            <div class="article-meta">
+                                <span><i class="fas fa-eye"></i> 3,421</span>
+                                <span><i class="fas fa-comments"></i> 89</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <button class="btn btn-sm btn-primary" onclick="showArticle(3)">اقرأ المقال</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card article-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop" 
+                             class="card-img-top" alt="Data Analysis">
+                        <div class="card-body">
+                            <span class="badge bg-info mb-2">تحليل البيانات</span>
+                            <h5 class="card-title">أدوات تحليل البيانات الحديثة</h5>
+                            <p class="card-text">استعراض شامل لأهم أدوات تحليل البيانات التي يحتاجها كل محلل بيانات محترف...</p>
+                            <div class="article-meta">
+                                <span><i class="fas fa-eye"></i> 1,876</span>
+                                <span><i class="fas fa-comments"></i> 52</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <button class="btn btn-sm btn-primary" onclick="showArticle(4)">اقرأ المقال</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card article-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&h=600&fit=crop" 
+                             class="card-img-top" alt="Cloud Computing">
+                        <div class="card-body">
+                            <span class="badge bg-secondary mb-2">الحوسبة السحابية</span>
+                            <h5 class="card-title">مقدمة في خدمات AWS</h5>
+                            <p class="card-text">تعرف على أساسيات Amazon Web Services وكيفية استخدامها في مشاريعك...</p>
+                            <div class="article-meta">
+                                <span><i class="fas fa-eye"></i> 2,543</span>
+                                <span><i class="fas fa-comments"></i> 71</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <button class="btn btn-sm btn-primary" onclick="showArticle(5)">اقرأ المقال</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card article-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=600&fit=crop" 
+                             class="card-img-top" alt="Mobile Development">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">تطوير التطبيقات</span>
+                            <h5 class="card-title">بناء تطبيقات الجوال مع Flutter</h5>
+                            <p class="card-text">دليل شامل لتطوير تطبيقات الجوال متعددة المنصات باستخدام إطار عمل Flutter...</p>
+                            <div class="article-meta">
+                                <span><i class="fas fa-eye"></i> 1,987</span>
+                                <span><i class="fas fa-comments"></i> 63</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <button class="btn btn-sm btn-primary" onclick="showArticle(6)">اقرأ المقال</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=600&fit=crop" 
+                         class="img-fluid rounded shadow" alt="Team">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="mb-4"><i class="fas fa-info-circle"></i> من نحن</h2>
+                    <p class="lead">نحن فريق من المتحمسين للتكنولوجيا والابتكار، نسعى لتقديم محتوى تقني عالي الجودة باللغة العربية.</p>
+                    <p>مدونتنا تغطي مواضيع متنوعة في عالم البرمجة والتطوير والتقنيات الحديثة. نؤمن بأهمية مشاركة المعرفة وتمكين المجتمع التقني العربي.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check-circle text-success"></i> محتوى تقني متميز</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success"></i> كُتاب متخصصون</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success"></i> تحديثات دورية</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success"></i> مجتمع نشط ومتفاعل</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5"><i class="fas fa-envelope"></i> تواصل معنا</h2>
+            <div class="row">
+                <div class="col-lg-6 mx-auto">
+                    <div class="card shadow">
+                        <div class="card-body p-4">
+                            <form id="contactForm">
+                                <div class="mb-3">
+                                    <label class="form-label">الاسم</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">البريد الإلكتروني</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">الموضوع</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">الرسالة</label>
+                                    <textarea class="form-control" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100">
+                                    <i class="fas fa-paper-plane"></i> إرسال الرسالة
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5><i class="fas fa-blog"></i> مدونة التقنية</h5>
+                    <p>وجهتك الأولى للمحتوى التقني باللغة العربية</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white-50">الرئيسية</a></li>
+                        <li><a href="#articles" class="text-white-50">المقالات</a></li>
+                        <li><a href="#about" class="text-white-50">من نحن</a></li>
+                        <li><a href="#contact" class="text-white-50">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>تابعنا</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-2x"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin fa-2x"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-github fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 مدونة التقنية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
